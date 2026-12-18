@@ -18,8 +18,7 @@ An automated soldering head must visit every component on a PCB exactly once and
 The two parents of a pair are different tours, and the notebook avoids reusing the same couple within a generation (up to 20 attempts).
 
 ## Dataset
-50 components: the 5 given in the practical work, plus 45 random points (fixed seed).
-
+50 components
 ## Files
 - `tp.ipynb`: Python implementation, parameter tuning and final run.
 - `ga_soldering_lab.html`: interactive interface (a separate JavaScript version of the GA).
